@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.ooqe.adventureblockoutlines.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"AdventureBlockOutlinesMixin"
+    ],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

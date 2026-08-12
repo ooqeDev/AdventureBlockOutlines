@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "adventureblockoutlines",
+	"version": "${version}",
+	"name": "Adventure Block Outlines",
+	"description": "Renders block outlines in adventure mode.",
+	"authors": [
+		"ooqe"
+	],
+	"contact": {
+		"sources": "https://github.com/ooqeDev/AdventureBlockOutlines"
+	},
+	"license": "MIT",
+	"icon": "assets/adventureblockoutlines/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.ooqe.adventureblockoutlines.AdventureBlockOutlines"
+		]
+	},
+	"mixins": [
+		"adventureblockoutlines.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
