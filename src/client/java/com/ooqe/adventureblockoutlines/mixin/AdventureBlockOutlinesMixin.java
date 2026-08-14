@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
 @Mixin(WorldRenderer.class)
 public class AdventureBlockOutlinesMixin {
-    @ModifyVariable(method = "render(Lnet/minecraft/client/util/ObjectAllocator;Lnet/minecraft/client/render/RenderTickCounter;ZLnet/minecraft/client/render/Camera;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;Lorg/joml/Vector4f;Z)V", at = @At("HEAD"), argsOnly = true, name = "renderBlockOutline")
+    @ModifyVariable(method = "render(Lnet/minecraft/client/util/ObjectAllocator;Lnet/minecraft/client/render/RenderTickCounter;ZLnet/minecraft/client/render/Camera;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lorg/joml/Matrix4f;Lcom/mojang/blaze3d/buffers/GpuBufferSlice;Lorg/joml/Vector4f;Z)V", at = @At("HEAD"), argsOnly = true, ordinal = 0)
     private boolean render(boolean render) {
         if (AdventureBlockOutlines.Toggled) {
             if (MinecraftClient.getInstance().interactionManager != null && MinecraftClient.getInstance().interactionManager.getCurrentGameMode() == GameMode.ADVENTURE) {
